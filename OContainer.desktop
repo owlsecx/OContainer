@@ -1,0 +1,13 @@
+#!/usr/bin/env xdg-open
+
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=OContainer
+Comment=Docker / OCI container & image security auditor (CIS Docker Benchmark)
+Exec=OContainer
+Icon=/usr/share/icons/Owl.png
+Terminal=true
+Categories=OScan;
+Keywords=OContainer;owlsec;security;docker;container;oci;compose;dockerfile;cis;
+StartupNotify=true
