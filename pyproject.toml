@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ocontainer"
-version = "1.0.1"
+version = "1.0"
 description = "Offline container / Dockerfile & image configuration auditor"
 readme = "README.md"
 requires-python = ">=3.8"
